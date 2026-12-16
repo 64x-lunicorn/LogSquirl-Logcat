@@ -15,7 +15,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(logsquirl_logcat
-    VERSION   0.4.0
+    VERSION   0.5.0
     LANGUAGES CXX
 )
 
@@ -95,8 +95,7 @@ install(TARGETS logsquirl_logcat LIBRARY DESTINATION "${PLUGIN_INSTALL_DIR}")
 # The icon plugin.json names, as the release packages carry it.
 install(FILES   plugin.json icon.png     DESTINATION "${PLUGIN_INSTALL_DIR}")
 # The filter group and highlighter set, next to the library as plugin.json
-# names them: LogSquirl 26.12 reads them from there, older hosts import them
-# (README).
+# names them: LogSquirl reads them from there.
 install(FILES   presets/logcat_filter.conf presets/logcat_highlighter.conf
         DESTINATION "${PLUGIN_INSTALL_DIR}")
 

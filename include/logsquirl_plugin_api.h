@@ -381,10 +381,10 @@ typedef struct {
      * label in another submenu is one of its own.  The item goes away when
      * the plugin is unloaded, not before: an item to be removed earlier is
      * registered with register_menu_action_ex.
-     * @param menu_path  Slash-separated path of submenus of the Plugins menu the
+     * @param menu_path  Slash-separated path of submenus of Plugins the
      *                   item goes into, e.g. "My Plugin/Sub" for
      *                   Plugins > My Plugin > Sub. An empty path (or "Plugins")
-     *                   puts the item directly into the Plugins menu.
+     *                   puts the item directly into Plugins.
      * @param label      Menu item label.
      * @param callback   Function called when the item is triggered.
      * @param user_data  Passed back to callback unchanged.

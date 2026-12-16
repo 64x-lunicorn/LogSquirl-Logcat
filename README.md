@@ -46,6 +46,8 @@ viewer where your other logs already are.
 
 ## Install
 
+Requires LogSquirl 26.12.0 or later.
+
 ### From LogSquirl
 
 *Plugins → Browse Plugins…* → **Android Logcat** → **Install**. The archive is
@@ -165,14 +167,10 @@ writes (the *threadtime* format, also with a user column):
   lines white on dark red, errors on light red, warnings on amber. Switch
   it on in the **Highlighters** menu.
 
-On LogSquirl 26.12 and later both are read from the plugin's directory
-while the plugin is enabled, named *Logcat (Android Logcat)* and *Logcat
-levels (Android Logcat)*: nothing to import. They are read-only; *Copy to
-my groups* makes a copy you can change. On an older LogSquirl, take the two
-files from the release archive, where they lie next to the library, or from
-the [`presets`](presets/) folder, and import each once: **Tools →
-Predefined filters…** and **Highlighters → Configure highlighters…**,
-*Import*, **OK**.
+Both are read from the plugin's directory while the plugin is enabled,
+named *Logcat (Android Logcat)* and *Logcat levels (Android Logcat)*:
+nothing to import. They are read-only; *Copy to my groups* makes a copy
+you can change.
 
 LogSquirl already recognises the logcat format itself (its built-in
 `logcat_log` Log Format): Table View, levels and timestamps need no file
