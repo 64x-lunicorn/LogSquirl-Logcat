@@ -2,6 +2,28 @@
   "plugin_id": "io.github.logsquirl.logcat",
   "releases": [
     {
+      "version": "0.5.0",
+      "api_version": 1,
+      "release_notes": "Android Logcat v0.5.0",
+      "assets": [
+        {
+          "platform": "macos",
+          "download_url": "https://github.com/64x-lunicorn/LogSquirl-Logcat/releases/download/v0.5.0/logsquirl-logcat-0.5.0-macos-arm64.zip",
+          "sha256": "0d5c369af8b31758817fc6edd92f695cf7ea2610710c870d9bee19a9ad1a0230"
+        },
+        {
+          "platform": "linux",
+          "download_url": "https://github.com/64x-lunicorn/LogSquirl-Logcat/releases/download/v0.5.0/logsquirl-logcat-0.5.0-linux-x64.zip",
+          "sha256": "64967e1e196f839ae41a1d916d85bc4005eb7b0be915dd441281f77317660846"
+        },
+        {
+          "platform": "windows",
+          "download_url": "https://github.com/64x-lunicorn/LogSquirl-Logcat/releases/download/v0.5.0/logsquirl-logcat-0.5.0-windows-x64.zip",
+          "sha256": "2aaae69cefb6cd5430c1a6a8171fcd6cef074f154ba5e1d3c9e37c35be51e1ff"
+        }
+      ]
+    },
+    {
       "version": "0.4.0",
       "api_version": 1,
       "release_notes": "Android Logcat v0.4.0",
