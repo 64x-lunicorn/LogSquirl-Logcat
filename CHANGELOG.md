@@ -7,16 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.0] — 2026-12-16
+
 ### Added
 - **A Logcat filter group and a Logcat levels highlighter set.** The filter
   group *Logcat* has *Crashes* (Java and native crashes, tombstones and the
   crash buffer), *ANRs* and *Errors and worse*; the highlighter set *Logcat
-  levels* colours fatal, error and warning lines. On LogSquirl 26.12 and
-  later they are listed while the plugin is enabled, with nothing to
-  import; on an older LogSquirl, import the two files from the release
-  archive (#29).
+  levels* colours fatal, error and warning lines. They are listed while
+  the plugin is enabled, with nothing to import (#29).
 
 ### Changed
+- **Requires LogSquirl 26.12.0 or later.** This release is built with the
+  Qt of LogSquirl 26.12.0 (Qt 6.12.1) and against its plugin API; an older
+  LogSquirl cannot load it (#65).
 - **One tile per device in the sidebar.** The Logcat tab shows a tile for
   each device: a device you plug in gets its tile by itself, titled by
   model and serial (`Pixel 8 · 3A1B…`), and says whether it is connected,
@@ -35,10 +38,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   stopped tile shows only the device (#49).
 - **The icon matches the other LogSquirl plugins.** The log lines stay
   inside the frame the other plugin icons use (#45).
-- **Built against the plugin API of LogSquirl 26.12.** LogSquirl 26.11 and
-  later start the plugin through `logsquirl_plugin_init_ex()` and tell it
-  which of their functions it may use; LogSquirl 26.10 starts it as before,
-  so the plugin still runs there.
 
 ### Fixed
 - **A log file that cannot be written stops the capture.** When the disk is
@@ -219,7 +218,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Documentation** — README with Mermaid architecture diagrams, developer
   guide for the Plugin SDK.
 
-[Unreleased]: https://github.com/64x-lunicorn/LogSquirl-Logcat/compare/v0.4.0...HEAD
+[Unreleased]: https://github.com/64x-lunicorn/LogSquirl-Logcat/compare/v0.5.0...HEAD
+[0.5.0]: https://github.com/64x-lunicorn/LogSquirl-Logcat/compare/v0.4.0...v0.5.0
 [0.4.0]: https://github.com/64x-lunicorn/LogSquirl-Logcat/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/64x-lunicorn/LogSquirl-Logcat/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/64x-lunicorn/LogSquirl-Logcat/compare/v0.1.0...v0.2.0

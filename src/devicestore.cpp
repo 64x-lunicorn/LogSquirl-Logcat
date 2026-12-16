@@ -91,7 +91,7 @@ void DeviceStore::remember( const QList<Device>& attached )
                   return d.serial == device.serial;
               } );
         if ( it == devices.end() ) {
-            devices.append( { device.serial, device.model, {} } );
+            devices.append( KnownDevice{ device.serial, device.model, {} } );
             changed = true;
         }
         else if ( !device.model.isEmpty() && it->model != device.model ) {
